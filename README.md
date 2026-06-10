@@ -10,3 +10,5 @@ Built interactive KPI cards and charts.
 Analyzed product, segment, and country-wise sales.
 Visualized yearly profit trends.
 Created an interactive dashboard for actionable insights.
+
+
